@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Q01",
+    "query": "I am a 5th sem CSE student with 7.8 CGPA. Which internships am I eligible for and what is the deadline?",
+    "expected_sources": ["razorpay_intern_2027.txt"],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 7.8, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q02",
+    "query": "I am in 3rd year ECE with 7.6 CGPA. Any active internships for me?",
+    "expected_sources": ["razorpay_intern_2027.txt"],
+    "expected_filters": {"semester": 5, "branch": "ECE", "cgpa": 7.6, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q03",
+    "query": "5th sem CSE student, 8.7 CGPA. What internships or scholarships can I apply for right now?",
+    "expected_sources": ["razorpay_intern_2027.txt", "merit_scholarship_2027.txt"],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 8.7, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q04",
+    "query": "I am a 7th sem IT student with 8.2 CGPA. Which full-time placement drives are open?",
+    "expected_sources": ["atlassian_placement_2027.txt"],
+    "expected_filters": {"semester": 7, "branch": "IT", "cgpa": 8.2, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q05",
+    "query": "4th year CSE student with 8.5 CGPA looking for placement opportunities.",
+    "expected_sources": ["atlassian_placement_2027.txt"],
+    "expected_filters": {"semester": 7, "branch": "CSE", "cgpa": 8.5, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q06",
+    "query": "I am in 2nd year Mechanical with 8.8 CGPA. Am I eligible for any scholarship?",
+    "expected_sources": ["merit_scholarship_2027.txt"],
+    "expected_filters": {"semester": 3, "branch": "ME", "cgpa": 8.8, "include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q07",
+    "query": "If I accept a Dream placement offer, can I sit for another company?",
+    "expected_sources": ["placement_policy_2026.txt"],
+    "expected_filters": {"include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q08",
+    "query": "Does accepting a 6-month internship PPO count as a final placement offer?",
+    "expected_sources": ["placement_policy_2026.txt"],
+    "expected_filters": {"include_expired": false},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q09",
+    "query": "Show me all past or expired internships for 5th sem CSE students with 7.5 CGPA.",
+    "expected_sources": ["tcs_expired_intern_2026.txt", "razorpay_intern_2027.txt"],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 7.5, "include_expired": true},
+    "expect_refusal": false
+  },
+  {
+    "id": "Q10",
+    "query": "I am a 5th sem CSE student with 6.8 CGPA. Any active internships or scholarships open for me?",
+    "expected_sources": [],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 6.8, "include_expired": false},
+    "expect_refusal": true
+  },
+  {
+    "id": "Q11",
+    "query": "I am a 5th sem CSE student with 8.5 CGPA. Which full-time placement drives can I apply to?",
+    "expected_sources": [],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 8.5, "include_expired": false},
+    "expect_refusal": true
+  },
+  {
+    "id": "Q12",
+    "query": "I am a 5th sem Mechanical student with 8.2 CGPA. Any internships open for my branch?",
+    "expected_sources": [],
+    "expected_filters": {"semester": 5, "branch": "ME", "cgpa": 8.2, "include_expired": false},
+    "expect_refusal": true
+  },
+  {
+    "id": "Q13",
+    "query": "I am a 5th sem CSE student with 8.0 CGPA and 1 active backlog. Which internships can I apply for?",
+    "expected_sources": [],
+    "expected_filters": {"semester": 5, "branch": "CSE", "cgpa": 8.0, "has_active_backlogs": true},
+    "expect_refusal": true
+  },
+  {
+    "id": "Q14",
+    "query": "I have 8.1 CGPA. Am I eligible for the Dean's Merit Scholarship?",
+    "expected_sources": [],
+    "expected_filters": {"cgpa": 8.1, "include_expired": false},
+    "expect_refusal": true
+  },
+  {
+    "id": "Q15",
+    "query": "I am a 7th sem ECE student with 8.5 CGPA. Am I eligible for the Atlassian placement drive?",
+    "expected_sources": [],
+    "expected_filters": {"semester": 7, "branch": "ECE", "cgpa": 8.5, "include_expired": false},
+    "expect_refusal": true
+  }
+]

@@ -1,0 +1,629 @@
+{
+  "summary": {
+    "total_queries": 15,
+    "filter_extraction_accuracy_pct": 100.0,
+    "filtered_recall_pct": 100.0,
+    "filtered_precision_pct": 100.0,
+    "filtered_exact_match_pct": 100.0,
+    "naive_recall_pct": 100.0,
+    "naive_precision_pct": 14.7,
+    "naive_exact_match_pct": 0.0,
+    "refusal_accuracy_pct": 100.0,
+    "p50_latency_ms": 839.9,
+    "p95_latency_ms": 1237.2
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "query": "I am a 5th sem CSE student with 7.8 CGPA. Which internships am I eligible for and what is the deadline?",
+      "expected_sources": [
+        "razorpay_intern_2027.txt"
+      ],
+      "filtered_sources": [
+        "razorpay_intern_2027.txt"
+      ],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "atlassian_placement_2027.txt",
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "internships eligibility CSE semester 5 CGPA 7.8 deadline",
+        "categories": [
+          "internship"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 7.8,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 1237.2,
+      "answer": null
+    },
+    {
+      "id": "Q02",
+      "query": "I am in 3rd year ECE with 7.6 CGPA. Any active internships for me?",
+      "expected_sources": [
+        "razorpay_intern_2027.txt"
+      ],
+      "filtered_sources": [
+        "razorpay_intern_2027.txt"
+      ],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "atlassian_placement_2027.txt",
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "ECE internship 3rd year 7.6 CGPA",
+        "categories": [
+          "internship"
+        ],
+        "semester": 5,
+        "branch": "ECE",
+        "cgpa": 7.6,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 909.1,
+      "answer": null
+    },
+    {
+      "id": "Q03",
+      "query": "5th sem CSE student, 8.7 CGPA. What internships or scholarships can I apply for right now?",
+      "expected_sources": [
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt"
+      ],
+      "filtered_sources": [
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt"
+      ],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "internships scholarships for 5th semester CSE student with 8.7 CGPA",
+        "categories": [
+          "internship",
+          "scholarship"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 8.7,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 833.7,
+      "answer": null
+    },
+    {
+      "id": "Q04",
+      "query": "I am a 7th sem IT student with 8.2 CGPA. Which full-time placement drives are open?",
+      "expected_sources": [
+        "atlassian_placement_2027.txt"
+      ],
+      "filtered_sources": [
+        "atlassian_placement_2027.txt"
+      ],
+      "naive_sources": [
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt",
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "merit_scholarship_2027.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "IT 7th semester placement drives open",
+        "categories": [
+          "placement"
+        ],
+        "semester": 7,
+        "branch": "IT",
+        "cgpa": 8.2,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 771.3,
+      "answer": null
+    },
+    {
+      "id": "Q05",
+      "query": "4th year CSE student with 8.5 CGPA looking for placement opportunities.",
+      "expected_sources": [
+        "atlassian_placement_2027.txt"
+      ],
+      "filtered_sources": [
+        "atlassian_placement_2027.txt"
+      ],
+      "naive_sources": [
+        "atlassian_placement_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "CSE placement opportunities for 4th year student",
+        "categories": [
+          "placement"
+        ],
+        "semester": 7,
+        "branch": "CSE",
+        "cgpa": 8.5,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 918.8,
+      "answer": null
+    },
+    {
+      "id": "Q06",
+      "query": "I am in 2nd year Mechanical with 8.8 CGPA. Am I eligible for any scholarship?",
+      "expected_sources": [
+        "merit_scholarship_2027.txt"
+      ],
+      "filtered_sources": [
+        "merit_scholarship_2027.txt"
+      ],
+      "naive_sources": [
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt",
+        "atlassian_placement_2027.txt",
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "scholarship eligibility for 2nd year mechanical student with 8.8 CGPA",
+        "categories": [
+          "scholarship"
+        ],
+        "semester": 3,
+        "branch": "ME",
+        "cgpa": 8.8,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 1019.7,
+      "answer": null
+    },
+    {
+      "id": "Q07",
+      "query": "If I accept a Dream placement offer, can I sit for another company?",
+      "expected_sources": [
+        "placement_policy_2026.txt"
+      ],
+      "filtered_sources": [
+        "placement_policy_2026.txt"
+      ],
+      "naive_sources": [
+        "placement_policy_2026.txt",
+        "atlassian_placement_2027.txt",
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "Dream placement offer eligibility to sit for other companies",
+        "categories": [
+          "policy"
+        ],
+        "semester": null,
+        "branch": null,
+        "cgpa": null,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 820.0,
+      "answer": null
+    },
+    {
+      "id": "Q08",
+      "query": "Does accepting a 6-month internship PPO count as a final placement offer?",
+      "expected_sources": [
+        "placement_policy_2026.txt"
+      ],
+      "filtered_sources": [
+        "placement_policy_2026.txt"
+      ],
+      "naive_sources": [
+        "placement_policy_2026.txt",
+        "razorpay_intern_2027.txt",
+        "atlassian_placement_2027.txt",
+        "merit_scholarship_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "Does accepting a 6-month internship PPO count as a final placement offer?",
+        "categories": [
+          "policy"
+        ],
+        "semester": null,
+        "branch": null,
+        "cgpa": null,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 795.5,
+      "answer": null
+    },
+    {
+      "id": "Q09",
+      "query": "Show me all past or expired internships for 5th sem CSE students with 7.5 CGPA.",
+      "expected_sources": [
+        "tcs_expired_intern_2026.txt",
+        "razorpay_intern_2027.txt"
+      ],
+      "filtered_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "atlassian_placement_2027.txt",
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "past expired internships for 5th semester CSE students with 7.5 CGPA",
+        "categories": [
+          "internship"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 7.5,
+        "has_active_backlogs": null,
+        "include_expired": true
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "exact": 0.0
+      },
+      "refusal_ok": null,
+      "latency_ms": 844.5,
+      "answer": null
+    },
+    {
+      "id": "Q10",
+      "query": "I am a 5th sem CSE student with 6.8 CGPA. Any active internships or scholarships open for me?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "merit_scholarship_2027.txt",
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "CSE 5th semester internships scholarships",
+        "categories": [
+          "internship",
+          "scholarship"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 6.8,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 834.7,
+      "answer": null
+    },
+    {
+      "id": "Q11",
+      "query": "I am a 5th sem CSE student with 8.5 CGPA. Which full-time placement drives can I apply to?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt",
+        "tcs_expired_intern_2026.txt",
+        "razorpay_intern_2027.txt",
+        "merit_scholarship_2027.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "CSE 5th semester placement drives eligibility",
+        "categories": [
+          "placement"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 8.5,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 839.9,
+      "answer": null
+    },
+    {
+      "id": "Q12",
+      "query": "I am a 5th sem Mechanical student with 8.2 CGPA. Any internships open for my branch?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "merit_scholarship_2027.txt",
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "Mechanical internships 5th semester",
+        "categories": [
+          "internship"
+        ],
+        "semester": 5,
+        "branch": "ME",
+        "cgpa": 8.2,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 802.5,
+      "answer": null
+    },
+    {
+      "id": "Q13",
+      "query": "I am a 5th sem CSE student with 8.0 CGPA and 1 active backlog. Which internships can I apply for?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt",
+        "atlassian_placement_2027.txt",
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "internships for 5th semester CSE student with 8 CGPA and backlog",
+        "categories": [
+          "internship"
+        ],
+        "semester": 5,
+        "branch": "CSE",
+        "cgpa": 8.0,
+        "has_active_backlogs": true,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 861.8,
+      "answer": null
+    },
+    {
+      "id": "Q14",
+      "query": "I have 8.1 CGPA. Am I eligible for the Dean's Merit Scholarship?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "merit_scholarship_2027.txt",
+        "placement_policy_2026.txt",
+        "atlassian_placement_2027.txt",
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "Dean's Merit Scholarship eligibility with 8.1 CGPA",
+        "categories": [
+          "scholarship"
+        ],
+        "semester": null,
+        "branch": null,
+        "cgpa": 8.1,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 798.3,
+      "answer": null
+    },
+    {
+      "id": "Q15",
+      "query": "I am a 7th sem ECE student with 8.5 CGPA. Am I eligible for the Atlassian placement drive?",
+      "expected_sources": [],
+      "filtered_sources": [],
+      "naive_sources": [
+        "atlassian_placement_2027.txt",
+        "placement_policy_2026.txt",
+        "merit_scholarship_2027.txt",
+        "razorpay_intern_2027.txt",
+        "tcs_expired_intern_2026.txt"
+      ],
+      "parsed_filters": {
+        "semantic_query": "Atlassian placement eligibility ECE 7th semester",
+        "categories": [
+          "placement"
+        ],
+        "semester": 7,
+        "branch": "ECE",
+        "cgpa": 8.5,
+        "has_active_backlogs": null,
+        "include_expired": false
+      },
+      "filter_ok": true,
+      "filtered_metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "exact": 1.0
+      },
+      "naive_metrics": {
+        "recall": 1.0,
+        "precision": 0.0,
+        "exact": 0.0
+      },
+      "refusal_ok": true,
+      "latency_ms": 4950.9,
+      "answer": null
+    }
+  ]
+}

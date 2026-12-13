@@ -1,8 +1,18 @@
 import os
 import httpx
 import streamlit as st
+def _get_api_url() -> str:
+    try:
+        if "CAMPUSSIGNAL_API_URL" in st.secrets:
+            return str(st.secrets["CAMPUSSIGNAL_API_URL"]).rstrip("/")
+    except Exception:
+        pass
+    return os.getenv("CAMPUSSIGNAL_API_URL", "http://127.0.0.1:8000").rstrip("/")
 
-API_URL = os.getenv("CAMPUSSIGNAL_API_URL", "http://127.0.0.1:8000")
+
+API_URL = _get_api_url()
+
+
 
 st.set_page_config(page_title="CampusSignal", page_icon="📡", layout="wide")
 st.title("📡 CampusSignal")
@@ -31,7 +41,7 @@ with st.sidebar:
                     f"{API_URL}/ingest",
                     params={"force": str(force_reingest).lower()},
                     files={"file": (uploaded.name, uploaded.getvalue(), uploaded.type or "application/octet-stream")},
-                    timeout=60.0,
+                    timeout=120.0,
                 )
                 resp.raise_for_status()
                 data = resp.json()
@@ -84,7 +94,7 @@ if prompt:
         )
 
     with st.chat_message("assistant"):
-        with st.spinner("Filtering notices and generating answer..."):
+        with st.spinner("Filtering notices and generating answer (first request may take ~45s if backend is waking up)..."):
             try:
                 resp = httpx.post(f"{API_URL}/ask", json=payload, timeout=60.0)
                 resp.raise_for_status()

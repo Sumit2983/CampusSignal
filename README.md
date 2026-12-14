@@ -4,7 +4,7 @@
 
 > **Why not vanilla RAG?** Pure semantic search retrieves expired drives, wrong-semester roles, and ineligible CGPA notices because they share the same keywords. CampusSignal extracts strict eligibility schemas at ingestion time and enforces **Qdrant payload filtering before vector retrieval**—raising Precision@5 from **14.7% → 100.0%** and Exact-Set Match from **0.0% → 100.0%** on a 15-query benchmark.
 
-🔗 **Live Demo:** https://YOUR-APP.streamlit.app  
+🔗 **Live Demo:** https://campusSignal.streamlit.app  
 ⚙️ **Live API Docs (FastAPI):** https://campussignal-api.onrender.com/docs
 
 
